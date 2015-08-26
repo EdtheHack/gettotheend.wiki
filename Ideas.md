@@ -1,7 +1,6 @@
-|Ideas|Doing|
-|Threaded Comments|Maybe|
-|Minimap Heatmap|Maybe|
-|Parallax|Yes|
+Threaded Comments Maybe
+Minimap Heatmap   Maybe
+Parallax          Yes
 
 Choices
 Random pool | order scrolling
