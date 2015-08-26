@@ -8,7 +8,7 @@ Parallax
 
 MySQL setup
 
-<playerscore>/<end pixel>
+\<playerscore>/\<end pixel>
 
 <total pixels scrolled>
 
